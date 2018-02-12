@@ -28,3 +28,11 @@ Open Android Studio and click on Start a new Android Studio project.We can see f
 Create repository in Github Account and push the folders in local Github to remote Github.
 
 
+![Folders](https://github.com/SireeshaPandala/ASE/blob/master/Documentation/Folders.PNG)
+
+
+
+![Github](https://github.com/SireeshaPandala/ASE/blob/master/Documentation/github.PNG)
+
+
+
