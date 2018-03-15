@@ -34,10 +34,26 @@ ICP team ID: 6-2
 5.User can register with the email and password that will be stored in the google firebase cloud
 6.After registering, the user can login with the email and password created and that will move to the Home Screen We used two web services in this application.They are Uclassify, Watson Api.
 
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/firebase%20login.PNG)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/creating%20templates.png)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/firebase%20registration%20code.png)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/weblogin.png)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/mylogin.jpg)
+
+
 **Watson Api** 
 This webservice2 is used to get the details of the picture which we has uploaded. User can upload any picture either from phone or computer. Once the image is uploaded we can see the image on the screen. Once the request is made the api returns the elements that are there in the image. Under the image we can see the elements that are there in that image.
+
 **Uclassify**
 This web service is used to tell the positivity and negativity of the text that is requested to the api User can enter his text either from his mobile or computer. After the text is entered when we press the search button we will be displayed with positivity and negativity of the content. The text can be of small size or of a long length.
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/Output%201.jpeg)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/Output%202.jpeg)
 
 **Cordova Plugin**
 
@@ -47,6 +63,14 @@ From the home page we can move to the next page ,when we click the OCR plugin wh
 
 We written three unit test cases for the login page using karma, jasmine framework Move to the Ionic project and go to the node_modules folder Install the karma and jasmine modules using npm. Create karma.conf JS file using npm Next add the files of JS,ionic,ngcordova, javascript controllers and test cases into the karma config file After that we need to create three test cases in angular js file We have created test cases for username and password to check if the username is empty, password is empty and both username , password is empty *At last the test cases are executed through the karma.conf.js file and results are executed in the console
 
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/karma.jpeg)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/Jasmine.jpeg)
+
 **Yslow**
 
 We have installed the Yslow from the google and started the application. From the Yslow testing we can get the following details. 1.Results 2.Grades 3.Statistics.
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/Yslow%20grading.jpeg)
+
+![](https://github.com/SireeshaPandala/ASE/blob/master/Lab%204/doccumentation/yslowstatistics.jpeg)
