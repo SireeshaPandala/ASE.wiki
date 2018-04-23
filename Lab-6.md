@@ -1,3 +1,8 @@
+# Lab 6
+
+**Team 6-2**
+
+
 Member 1 Name: Nukala Lakshmi Naga Sai Sandeep Class id: 23
 
 Member 2 Name: Sireesha Pandala Class id: 24
